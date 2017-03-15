@@ -1,7 +1,7 @@
-= 
-Welcome to the Graphic wiki!
+== 
+Welcome to the Graphic wiki! \
 - OH SHIT I'M SORRY.
-- Sorry for what? 👍 =
+- Sorry for what? 👍 ==
 
 
 Органайзер с возможностью планирования твоего рабочего времени для своевременного выполнения задач
